@@ -156,7 +156,7 @@ li {
 
 /* main */
 
-.title-section {
+/* .title-section {
   max-width: 1440px;
   display: flex;                         
   align-items: center;         
@@ -210,9 +210,9 @@ li {
 .title-button:hover,
 .title-button:focus {
   background-color: #404bbf;
-}
+} */
 
-.visually-hidden {
+/* .visually-hidden {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -223,9 +223,9 @@ li {
   clip-path: inset(100%);
   clip: rect(0, 0, 0, 0);
   overflow: hidden;
-}
+} */
 
-.benefits-list {
+/* .benefits-list {
   display: flex;
   gap: 24px;
 }
@@ -260,9 +260,9 @@ li {
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
-}
+} */
 
-.our-team {
+/* .our-team {
   background-color: #f4f4fd;
 }
 
@@ -275,9 +275,9 @@ li {
   color: #2e2f42;
   text-transform: capitalize;
   margin-bottom: 72px;
-}
+} */
 
-.team-group {
+/* .team-group {
   width: 100%;
   display: flex;
   gap: 24px;
@@ -350,7 +350,7 @@ li {
 .social-frame .social-link:hover,
 .social-frame .social-link:focus {
   background-color: #404bbf;
-}
+} */
 
 .portfolio-list {
   display: flex;
@@ -595,7 +595,7 @@ li {
   transform: translate(-50%, -50%) scale(1.5);
 }
 
-.close-button {
+/* .close-button {
   position: absolute;
   display: flex;
   align-items: center;
@@ -631,7 +631,7 @@ li {
 .close-button:hover .close-icon,
 .close-button:focus .close-icon {
   fill: #fff;
-}
+} */
 
 .modal-text {
   font-weight: 500;

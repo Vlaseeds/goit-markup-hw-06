@@ -478,10 +478,10 @@ address {
   background-color: #404bbf;
 }
 
-@media (min-resolution: 2x) {
+@media screen and (min-resolution: 192dpi) {
   .title-section {
     background-image: linear-gradient(rgba(46, 47, 66, 70%), rgba(46, 47, 66, 70%)),
-    url(../images/mobile-first-section-people-office2x.jpg);
+    url(../images/mobile-first-section-people-office@2x.jpg);
   }
 }
 
